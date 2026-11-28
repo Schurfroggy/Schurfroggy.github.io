@@ -5,6 +5,7 @@
 import type { ImageMetadata } from "astro";
 import openFrontCover from "@/assets/games/openfront.jpg";
 import minecraftCaicaiCover from "@/assets/games/mc-caicai-cover.png";
+import sts2cikuCover from "@/assets/games/sts2ciku-cover.png";
 
 export type GameStatus = "playable" | "wip" | "offline";
 
@@ -54,5 +55,16 @@ export const GAMES: Game[] = [
     tags: ["Minecraft", "猜词", "中文"],
     status: "playable",
     play: "https://minecraftcaicai.terrencelamnerds.workers.dev/",
+  },
+  {
+    slug: "sts2ciku",
+    title: "尖塔猜牌",
+    tagline: "杀戮尖塔 2 · 好友猜牌与图鉴",
+    description:
+      "和好友一起猜出自己的隐藏卡牌：看得见别人的牌，通过提问与推理找到答案。支持 2–8 人好友房、轮流猜牌和投票换牌，还可在图鉴中浏览卡牌与升级效果。",
+    cover: sts2cikuCover,
+    tags: ["杀戮尖塔 2", "多人", "猜牌"],
+    status: "playable",
+    play: "https://guess.schurfroggy.art/",
   },
 ];
